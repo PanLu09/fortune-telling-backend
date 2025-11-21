@@ -1,0 +1,18 @@
+[project]
+name = "laplacelab-fortune-backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.115.12",
+    "lunar-python>=1.4.3",
+    "openai>=1.70.0",
+    "opencv-python-headless>=4.11.0.86",
+    "pymysql>=1.1.1",
+    "pyyaml>=6.0.2",
+    "sqlalchemy>=2.0.40",
+    "ultralytics>=8.3.103",
+    "uvicorn>=0.34.0",
+]

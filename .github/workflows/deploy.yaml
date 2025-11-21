@@ -1,0 +1,157 @@
+name: Build and Deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      env:
+        description: 'Environment'
+        required: true
+        default: 'int'
+        type: choice
+        options:
+          - int
+          - test
+          - prod
+      deploy-target:
+        description: 'Target Server'
+        required: true
+        default: 'azure'
+        type: choice
+        options:
+          - azure
+          - tencent
+
+permissions:
+  id-token: write
+  contents: write
+
+env:
+  ENV: ${{ github.event.inputs.env }}
+  DEPLOY_TARGET: ${{ github.event.inputs.deploy-target }}
+  DOCKER_REGISTRY: ${{ github.event.inputs.deploy-target == 'azure' && 'laplacelabacrasia.azurecr.io' || 'registry.us-west-1.aliyuncs.com' }}
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ env.VERSION }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          submodules: true
+          path: '.'
+          
+      - name: Generate Version
+        id: set_version
+        env:
+          ENV: ${{ env.ENV }}
+        run: |
+          chmod +x $GITHUB_WORKSPACE/deploy/prepare/version.sh
+          $GITHUB_WORKSPACE/deploy/prepare/version.sh
+
+  build:
+    needs: prepare
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          submodules: true
+          path: '.'
+
+      - name: Login to Registry
+        uses: docker/login-action@v2
+        if: ${{ github.event.inputs.deploy-target == 'tencent' }}
+        with:
+          registry: ${{ env.DOCKER_REGISTRY }}
+          username: ${{ secrets.ACR_DOCKER_USERNAME }}
+          password: ${{ secrets.ACR_DOCKER_PASSWORD }}
+
+      - name: Azure Cloud Login
+        uses: azure/login@v1
+        if: ${{ github.event.inputs.deploy-target == 'azure' }}
+        with:
+          creds: ${{ secrets.LAPLACELAB_AZURE_CREDENTIALS }}
+
+      - name: Build and Push Image
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+          DOCKER_REGISTRY: ${{ env.DOCKER_REGISTRY }}
+          OPEN_API_KEY: ${{ secrets.OPEN_API_KEY_FOR_ONEAPI }}
+          ACR_DOCKER_USERNAME: ${{ secrets.ACR_DOCKER_USERNAME }}
+          ACR_DOCKER_PASSWORD: ${{ secrets.ACR_DOCKER_PASSWORD }}
+        run: |
+          chmod +x $GITHUB_WORKSPACE/deploy/docker/build.sh
+          $GITHUB_WORKSPACE/deploy/docker/build.sh
+
+  deploy-azure:
+    needs: [prepare, build]
+    if: ${{ github.event.inputs.deploy-target == 'azure' && (github.event.inputs.env == 'int' || github.event.inputs.env == 'prod') }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          submodules: true
+          path: '.'
+
+      - name: Azure Cloud Login
+        uses: azure/login@v1
+        with:
+          creds: ${{ secrets.LAPLACELAB_AZURE_CREDENTIALS }}
+
+      - name: Deploy to Azure
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+          DOCKER_REGISTRY: ${{ env.DOCKER_REGISTRY }}
+          APP_NAME: ${{ github.event.repository.name }}
+          BRANCH_NAME: ${{ github.ref_name }}
+          LARK_WEBHOOK_TOKEN: ${{ secrets.LAPLACELAB_GITHUB_LARK_WEBHOOK_TOKEN }}
+        run: |
+          chmod +x $GITHUB_WORKSPACE/deploy/azure/aci_deploy.sh
+          $GITHUB_WORKSPACE/deploy/azure/aci_deploy.sh
+
+      # TODO: move to lark bot
+      - name: Notify Deploy Completed
+        if: ${{ always() }}
+        run: |
+          STATUS=${{ job.status }}
+          MESSAGE="【Github Action】${{ github.event.repository.name }} 在Azure ${{ env.ENV }} 环境部署: $STATUS"
+          ENCODED_MESSAGE=$(echo "$MESSAGE" | jq -sRr @uri)
+          curl -X GET "https://api.day.app/Roro6ewg8sDwvYo9gYr2fC/$ENCODED_MESSAGE"
+
+  deploy-tencent:
+    needs: [prepare, build]
+    if: ${{ github.event.inputs.deploy-target == 'tencent' && github.event.inputs.env == 'test' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to Tencent
+        env:
+          ENV: ${{ env.ENV }}
+          VERSION: ${{ needs.prepare.outputs.version }}
+        uses: joshlk/jenkins-githubaction@master
+        with:
+          url: https://jenkins.laplacelab.cn
+          job_name: laplacelab-test/laplacelab-fortune-backend
+          username: ${{ secrets.LAPLACELAB_JENKINS_USERNAME }}
+          api_token: ${{ secrets.LAPLACELAB_JENKINS_API_TOKEN }}
+          parameters: |
+            {
+              "BRANCH_NAME": "${{ github.ref_name }}",
+              "APP_DOCKER_IMAGE": "${{ env.VERSION }}"
+            }
+          timeout: "600"
+          wait: ""
+
+      # TODO: move to lark bot
+      - name: Notify Deploy Completed
+        if: ${{ always() }}
+        run: |
+          STATUS=${{ job.status }}
+          MESSAGE="【Github Action】${{ github.event.repository.name }} 在腾讯云${{ env.ENV }}环境部署: $STATUS"
+          ENCODED_MESSAGE=$(echo "$MESSAGE" | jq -sRr @uri)
+          curl -X GET "https://api.day.app/Roro6ewg8sDwvYo9gYr2fC/$ENCODED_MESSAGE"

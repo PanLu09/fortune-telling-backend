@@ -1,0 +1,3 @@
+log_path: "logs"
+answer_book:
+  db_path: "./assets/answers_source/book_answer_db.json"

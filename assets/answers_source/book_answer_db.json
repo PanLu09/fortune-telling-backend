@@ -1,0 +1,1757 @@
+[
+    {
+        "id": 1,
+        "en": "YOU WILL NOT BE DISAPPOINTED",
+        "zh": "你不会失望的"
+    },
+    {
+        "id": 2,
+        "en": "SHOW YOUR APPRECIATION",
+        "zh": "展示你的感激之情"
+    },
+    {
+        "id": 3,
+        "en": "YOUR ACTIONS WILL IMPROVE THINGS",
+        "zh": "你的行动将改善事物"
+    },
+    {
+        "id": 4,
+        "en": "DON’T BET ON IT",
+        "zh": "不要赌"
+    },
+    {
+        "id": 5,
+        "en": "ADOPT AN ADVENTUROUS ATTITUDE",
+        "zh": "采取冒险的态度"
+    },
+    {
+        "id": 6,
+        "en": "FOLLOW THE ADVICE OF EXPERTS",
+        "zh": "听取专家意见"
+    },
+    {
+        "id": 7,
+        "en": "YOU COULD FIND YOURSELF UNABLE TO COMPROMISE",
+        "zh": "你可能会发现自己无法做到"
+    },
+    {
+        "id": 8,
+        "en": "FOCUS ON YOUR HOME LIFE",
+        "zh": "专注于你的家庭生活"
+    },
+    {
+        "id": 9,
+        "en": "INVESTIGATE AND THEN ENJOY IT",
+        "zh": "调查然后享受它"
+    },
+    {
+        "id": 10,
+        "en": "DEFINITELY",
+        "zh": "无疑"
+    },
+    {
+        "id": 11,
+        "en": "ONLY DO IT ONCE",
+        "zh": "只做一次"
+    },
+    {
+        "id": 12,
+        "en": "YOU MAY HAVE OPPOSITION",
+        "zh": "你可能会遇到反对"
+    },
+    {
+        "id": 13,
+        "en": "IT WILL REMAIN UNPREDICTABLE",
+        "zh": "它将保持不可预测"
+    },
+    {
+        "id": 14,
+        "en": "YOU’LL NEED TO TAKE THE INITIATIVE",
+        "zh": "你需要主动"
+    },
+    {
+        "id": 15,
+        "en": "CONSIDER IT AN OPPORTUNITY",
+        "zh": "认为这是机会"
+    },
+    {
+        "id": 16,
+        "en": "BE DELIBERATE",
+        "zh": "深思熟虑"
+    },
+    {
+        "id": 17,
+        "en": "ABSOLUTELY NOT",
+        "zh": "绝对不"
+    },
+    {
+        "id": 18,
+        "en": "EXPLORE IT WITH PLAYFUL CURIOSITY",
+        "zh": "铆足你的好奇心去探索"
+    },
+    {
+        "id": 19,
+        "en": "PERHAPS, WHEN YOU’RE OLDER",
+        "zh": "也许吧当你长大时"
+    },
+    {
+        "id": 20,
+        "en": "BE DELIGHTFULLY SURE OF IT",
+        "zh": "愉快地确定"
+    },
+    {
+        "id": 21,
+        "en": "BETTER TO WAIT",
+        "zh": "最好等等"
+    },
+    {
+        "id": 22,
+        "en": "REPRIORITIZE WHAT IS IMPORTANT",
+        "zh": "轻重缓急"
+    },
+    {
+        "id": 23,
+        "en": "IT SEEMS ASSURED",
+        "zh": "看来有戏"
+    },
+    {
+        "id": 24,
+        "en": "CREATE MORE SPACE FOR IT",
+        "zh": "创造更多空间"
+    },
+    {
+        "id": 25,
+        "en": "DO IT EARLY",
+        "zh": "趁早行动"
+    },
+    {
+        "id": 26,
+        "en": "KEEP IT TO YOURSELF",
+        "zh": "给你自己留着"
+    },
+    {
+        "id": 27,
+        "en": "ALLOW YOURSELF TO REST FIRST",
+        "zh": "先让自己休息"
+    },
+    {
+        "id": 28,
+        "en": "IT IS SENSIBLE",
+        "zh": "这是明智的"
+    },
+    {
+        "id": 29,
+        "en": "YOU’LL HAVE TO MAKE IT UP AS YOU GO",
+        "zh": "你得边做边想随机应变"
+    },
+    {
+        "id": 30,
+        "en": "STARTLING EVENTS MAY OCCUR AS A RESULT",
+        "zh": "可能会发生出乎意料的事件"
+    },
+    {
+        "id": 31,
+        "en": "THE ANSWER MAY COME TO YOU IN ANOTHER LANGUAGE",
+        "zh": "答案可能以其他语言呈现给你"
+    },
+    {
+        "id": 32,
+        "en": "YOU WILL NEED TO ACCOMMODATE",
+        "zh": "你将需要包容"
+    },
+    {
+        "id": 33,
+        "en": "DOUBT IT",
+        "zh": "质疑"
+    },
+    {
+        "id": 34,
+        "en": "IT WILL BRING GOOD LUCK",
+        "zh": "它会带来好运"
+    },
+    {
+        "id": 35,
+        "en": "IT MAY BE CHALLENGING, BUT YOU WILL FIND VALUE IN IT",
+        "zh": "这可能是具有挑战性的但你能行"
+    },
+    {
+        "id": 36,
+        "en": "BE PATIENT",
+        "zh": "要有耐心"
+    },
+    {
+        "id": 37,
+        "en": "YOU WILL FIND OUT EVERYTHING YOU’LL NEED TO KNOW",
+        "zh": "你会发现一切"
+    },
+    {
+        "id": 38,
+        "en": "THERE IS A SUBSTANTIAL LINK TO ANOTHER SITUATION",
+        "zh": "与另一个有重要联系"
+    },
+    {
+        "id": 39,
+        "en": "WATCH AND SEE WHAT HAPPENS",
+        "zh": "静观其变"
+    },
+    {
+        "id": 40,
+        "en": "YOU KNOW BETTER NOW THAN EVER BEFORE",
+        "zh": "你比以往任何时间都清楚"
+    },
+    {
+        "id": 41,
+        "en": "IT WILL AFFECT HOW OTHERS SEE YOU",
+        "zh": "它将影响别人看你的方式"
+    },
+    {
+        "id": 42,
+        "en": "RECONSIDER YOUR APPROACH",
+        "zh": "重新考虑你的方法"
+    },
+    {
+        "id": 43,
+        "en": "YOU’LL BE HAPPY YOU DID",
+        "zh": "你会很高兴你这样做了"
+    },
+    {
+        "id": 44,
+        "en": "GET IT IN WRITING",
+        "zh": "立此存照"
+    },
+    {
+        "id": 45,
+        "en": "UNFAVORABLE AT THIS TIME",
+        "zh": "目前不利"
+    },
+    {
+        "id": 46,
+        "en": "IT IS NOT SOMETHING TO BE TAKEN LIGHTLY",
+        "zh": "不可轻视"
+    },
+    {
+        "id": 47,
+        "en": "UPGRADE IN ANY WAY YOU CAN",
+        "zh": "尽一切可能升级"
+    },
+    {
+        "id": 48,
+        "en": "IF YOU DO AS YOU’RE TOLD",
+        "zh": "如果你按照指示行事"
+    },
+    {
+        "id": 49,
+        "en": "IF IT’S DONE WELL; IF NOT, DON’T DO IT AT ALL",
+        "zh": "如果做得好就做如果做得不好就不要做"
+    },
+    {
+        "id": 50,
+        "en": "DON’T ASK FOR ANY MORE AT THIS TIME",
+        "zh": "停止索求"
+    },
+    {
+        "id": 51,
+        "en": "AVOID THE FIRST SOLUTION",
+        "zh": "避免第一种方案"
+    },
+    {
+        "id": 52,
+        "en": "YOU’LL GET THE FINAL WORD",
+        "zh": "你说了算"
+    },
+    {
+        "id": 53,
+        "en": "PROCEED AT A MORE RELAXED PACE",
+        "zh": "放缓脚步"
+    },
+    {
+        "id": 54,
+        "en": "THE BEST SOLUTION MAY NOT BE THE OBVIOUS ONE",
+        "zh": "可能不是最佳解决方案"
+    },
+    {
+        "id": 55,
+        "en": "REMAIN FLEXIBLE",
+        "zh": "保持灵活"
+    },
+    {
+        "id": 56,
+        "en": "RESPECT THE RULES",
+        "zh": "尊重规则"
+    },
+    {
+        "id": 57,
+        "en": "TAKE THE LEAD",
+        "zh": "带头行动"
+    },
+    {
+        "id": 58,
+        "en": "CHOOSE YOUR WORDS THOUGHTFULLY",
+        "zh": "字斟句酌"
+    },
+    {
+        "id": 59,
+        "en": "YOU MAY BE HANGING ON TO AN OUTDATED IDEAL",
+        "zh": "你可能会坚持"
+    },
+    {
+        "id": 60,
+        "en": "THERE MAY BE A STRUGGLE",
+        "zh": "可能会有一场斗争"
+    },
+    {
+        "id": 61,
+        "en": "YOU’LL HAVE THE ENTHUSIASM YOU’LL NEED",
+        "zh": "你会拥有热情"
+    },
+    {
+        "id": 62,
+        "en": "PROVIDED YOU SAY “THANK YOU”",
+        "zh": "只要你说谢谢"
+    },
+    {
+        "id": 63,
+        "en": "ENJOY THE EXPERIENCE",
+        "zh": "享受这场体验"
+    },
+    {
+        "id": 64,
+        "en": "APPROACH CAUTIOUSLY",
+        "zh": "慎入"
+    },
+    {
+        "id": 65,
+        "en": "BE YOUR OWN BEST ADVOCATE",
+        "zh": "做自己最好的拥护者"
+    },
+    {
+        "id": 66,
+        "en": "BE HAPPY FOR ANOTHER",
+        "zh": "为别人感到开心"
+    },
+    {
+        "id": 67,
+        "en": "PAY ATTENTION TO THE DETAILS",
+        "zh": "注意细节"
+    },
+    {
+        "id": 68,
+        "en": "WATCH YOUR STEP AS YOU GO",
+        "zh": "检查你的步骤"
+    },
+    {
+        "id": 69,
+        "en": "SPEAK UP ABOUT IT",
+        "zh": "大声说出来"
+    },
+    {
+        "id": 70,
+        "en": "DON’T HESITATE",
+        "zh": "不要犹豫"
+    },
+    {
+        "id": 71,
+        "en": "THIS IS A GOOD TIME TO MAKE A NEW PLAN",
+        "zh": "现在是制定新计划的好时机"
+    },
+    {
+        "id": 72,
+        "en": "MOVE ON",
+        "zh": "继续前进"
+    },
+    {
+        "id": 73,
+        "en": "A STRONG COMMITMENT WILL ACHIEVE GOOD RESULTS",
+        "zh": "坚定的承诺会取得良好的结果"
+    },
+    {
+        "id": 74,
+        "en": "IT MAY NOT BE LOGICAL",
+        "zh": "未必合乎逻辑"
+    },
+    {
+        "id": 75,
+        "en": "THERE IS NO GUARANTEE",
+        "zh": "不保证"
+    },
+    {
+        "id": 76,
+        "en": "THE CIRCUMSTANCES COULD CHANGE VERY QUICKLY",
+        "zh": "情况可能会很快改变"
+    },
+    {
+        "id": 77,
+        "en": "DON’T GET CAUGHT UP IN YOUR EMOTIONS",
+        "zh": "不要沉浸在情绪中"
+    },
+    {
+        "id": 78,
+        "en": "SHIFT YOUR FOCUS",
+        "zh": "转变你的注意力"
+    },
+    {
+        "id": 79,
+        "en": "IT IS SIGNIFICANT",
+        "zh": "意义重大"
+    },
+    {
+        "id": 80,
+        "en": "REPRIORITIZE WHAT IS IMPORTANT",
+        "zh": "轻重缓急"
+    },
+    {
+        "id": 81,
+        "en": "MAKE A LIST OF WHY NOT",
+        "zh": "列出来为什么不做的原因"
+    },
+    {
+        "id": 82,
+        "en": "DON’T WAIT",
+        "zh": "不要等待"
+    },
+    {
+        "id": 83,
+        "en": "TAKE YOUR TIME",
+        "zh": "慢慢来"
+    },
+    {
+        "id": 84,
+        "en": "THERE IS GOOD REASON TO BE OPTIMISTIC",
+        "zh": "有充分的理由乐观"
+    },
+    {
+        "id": 85,
+        "en": "IT IS SOMETHING YOU WON’T FORGET",
+        "zh": "让你终生难忘"
+    },
+    {
+        "id": 86,
+        "en": "SEEK OUT MORE OPTIONS",
+        "zh": "寻求更多选择"
+    },
+    {
+        "id": 87,
+        "en": "FOLLOW THROUGH ON YOUR OBLIGATIONS",
+        "zh": "履行义务"
+    },
+    {
+        "id": 88,
+        "en": "DEAL WITH IT LATER",
+        "zh": "稍后处理"
+    },
+    {
+        "id": 89,
+        "en": "REVEAL YOUR THOUGHTS TO A TRUSTED CONFIDANTE",
+        "zh": "向知己吐露心声"
+    },
+    {
+        "id": 90,
+        "en": "FOLLOW SOMEONE ELSE’S LEAD",
+        "zh": "跟随别人的领导"
+    },
+    {
+        "id": 91,
+        "en": "YOU COULD FIND YOURSELF UNABLE TO COMPROMISE",
+        "zh": "你会发现自己无法妥协"
+    },
+    {
+        "id": 92,
+        "en": "MAKE A LIST OF WHY",
+        "zh": "列出为什么"
+    },
+    {
+        "id": 93,
+        "en": "TAKE A CHANCE",
+        "zh": "抓住机会"
+    },
+    {
+        "id": 94,
+        "en": "YOUR ACTIONS WILL IMPROVE THINGS",
+        "zh": "你的行动会事物更好"
+    },
+    {
+        "id": 95,
+        "en": "ASK FOR HELP",
+        "zh": "寻求帮助"
+    },
+    {
+        "id": 96,
+        "en": "KNOW WHEN IT’S TIME TO GO",
+        "zh": "见好就收"
+    },
+    {
+        "id": 97,
+        "en": "ACCEPT A CHANGE TO YOUR ROUTINE",
+        "zh": "接受对你的日常生活的改变"
+    },
+    {
+        "id": 98,
+        "en": "YOU’LL NEED TO TAKE THE INITIATIVE",
+        "zh": "你需要主动出击"
+    },
+    {
+        "id": 99,
+        "en": "YOU’LL HAVE TO COMPROMISE",
+        "zh": "你必须妥协"
+    },
+    {
+        "id": 100,
+        "en": "YOU NEED MORE INFORMATION",
+        "zh": "你需要更多信息"
+    },
+    {
+        "id": 101,
+        "en": "TRUST YOUR ORIGINAL THOUGHT",
+        "zh": "相信你最初的想法"
+    },
+    {
+        "id": 102,
+        "en": "SEEK OUT THE PATH OF LEAST RESISTANCE",
+        "zh": "另辟蹊径"
+    },
+    {
+        "id": 103,
+        "en": "IT WILL CREATE A STIR",
+        "zh": "会引起轰动"
+    },
+    {
+        "id": 104,
+        "en": "YOU’LL OVERCOME ANY OBSTACLES",
+        "zh": "你会克服任何障碍"
+    },
+    {
+        "id": 105,
+        "en": "IT WOULD BE BETTER TO FOCUS ON YOUR WORK",
+        "zh": "最好专注于你的工作"
+    },
+    {
+        "id": 106,
+        "en": "IT WILL BE A PLEASURE",
+        "zh": "这将是一件愉快的事情"
+    },
+    {
+        "id": 107,
+        "en": "BE MORE GENEROUS",
+        "zh": "更加慷慨"
+    },
+    {
+        "id": 108,
+        "en": "BET ON IT",
+        "zh": "赌一把"
+    },
+    {
+        "id": 109,
+        "en": "GOOD THINGS ARE SEEKING YOU OUT",
+        "zh": "好消息在等着你"
+    },
+    {
+        "id": 110,
+        "en": "DON’T LEAVE ROOM FOR REGRET",
+        "zh": "不要留下后悔的余地"
+    },
+    {
+        "id": 111,
+        "en": "MAKE A CONTRIBUTION",
+        "zh": "做出贡献"
+    },
+    {
+        "id": 112,
+        "en": "MISHAPS ARE HIGHLY PROBABLE",
+        "zh": "极有可能发生事故"
+    },
+    {
+        "id": 113,
+        "en": "PRESS FOR CLOSURE",
+        "zh": "按下关闭按钮"
+    },
+    {
+        "id": 114,
+        "en": "REALIZE THAT TOO MANY CHOICES CAN BE AS DIFFICULT AS TOO FEW",
+        "zh": "认识到选择太多和选择太少一样困难"
+    },
+    {
+        "id": 115,
+        "en": "YES",
+        "zh": "是"
+    },
+    {
+        "id": 116,
+        "en": "LISTEN CAREFULLY; THEN YOU WILL KNOW",
+        "zh": "仔细倾听你会知道"
+    },
+    {
+        "id": 117,
+        "en": "THE ANSWER IS IN YOUR BACKYARD",
+        "zh": "答案就在你家后院"
+    },
+    {
+        "id": 118,
+        "en": "LAUGH ABOUT IT",
+        "zh": "一笑置之"
+    },
+    {
+        "id": 119,
+        "en": "LET YOUR EMOTIONS GUIDE YOU",
+        "zh": "让你的情绪引导你"
+    },
+    {
+        "id": 120,
+        "en": "OTHERS WILL DEPEND ON YOUR CHOICES",
+        "zh": "其他取决于你的选择"
+    },
+    {
+        "id": 121,
+        "en": "LET IT GO",
+        "zh": "放手"
+    },
+    {
+        "id": 122,
+        "en": "IT’S TIME FOR YOU TO GO",
+        "zh": "是时候走"
+    },
+    {
+        "id": 123,
+        "en": "DON’T BE DISTRACTED",
+        "zh": "不要分心"
+    },
+    {
+        "id": 124,
+        "en": "GIVE IT ALL YOU’VE GOT",
+        "zh": "全力以赴"
+    },
+    {
+        "id": 125,
+        "en": "YOU DON’T REALLY CARE",
+        "zh": "你并不真的在乎"
+    },
+    {
+        "id": 126,
+        "en": "YOU’LL NEED TO CONSIDER OTHER WAYS",
+        "zh": "你需要考虑其他方法"
+    },
+    {
+        "id": 127,
+        "en": "A YEAR FROM NOW IT WON’T MATTER",
+        "zh": "一年后就无所谓了"
+    },
+    {
+        "id": 128,
+        "en": "FOLLOW THE ADVICE OF EXPERTS",
+        "zh": "听从专家建议"
+    },
+    {
+        "id": 129,
+        "en": "IT COULD BE EXTRAORDINARY",
+        "zh": "这可能是非同寻常的"
+    },
+    {
+        "id": 130,
+        "en": "COUNT TO TEN; ASK AGAIN",
+        "zh": "数到十再问一遍"
+    },
+    {
+        "id": 131,
+        "en": "ACT AS THOUGH IT IS ALREADY REAL",
+        "zh": "就好像它已经是真实的一样行事"
+    },
+    {
+        "id": 132,
+        "en": "SETTING PRIORITIES WILL BE A NECESSARY PART OF THE PROCESS",
+        "zh": "设定优先级将是这个过程的必要部分"
+    },
+    {
+        "id": 133,
+        "en": "USE YOUR IMAGINATION",
+        "zh": "发挥你的想象力"
+    },
+    {
+        "id": 134,
+        "en": "IT’S GONNA BE GREAT",
+        "zh": "会很棒的"
+    },
+    {
+        "id": 135,
+        "en": "TO ENSURE THE BEST DECISION, BE CALM",
+        "zh": "为了确保最好的决定保持冷静"
+    },
+    {
+        "id": 136,
+        "en": "WAIT",
+        "zh": "等待"
+    },
+    {
+        "id": 137,
+        "en": "YOU’LL HAVE TO MAKE IT UP AS YOU GO",
+        "zh": "你得边做边想随机应变"
+    },
+    {
+        "id": 138,
+        "en": "FOLLOW THE DIRECTIONS",
+        "zh": "遵循指示"
+    },
+    {
+        "id": 139,
+        "en": "UNQUESTIONABLY",
+        "zh": "毫无疑问"
+    },
+    {
+        "id": 140,
+        "en": "OF COURSE",
+        "zh": "当然"
+    },
+    {
+        "id": 141,
+        "en": "LOOK FOR WHAT MAY BE HIDDEN",
+        "zh": "寻找可能隐藏的内容"
+    },
+    {
+        "id": 142,
+        "en": "YOU KNOW BETTER NOW THAN EVER BEFORE",
+        "zh": "你现在比以往任何时候都更了解"
+    },
+    {
+        "id": 143,
+        "en": "TRUST YOUR INTUITION",
+        "zh": "相信直觉"
+    },
+    {
+        "id": 144,
+        "en": "DON’T MISS AN OPPORTUNITY",
+        "zh": "机不可失"
+    },
+    {
+        "id": 145,
+        "en": "ASK YOUR FATHER",
+        "zh": "问问父亲"
+    },
+    {
+        "id": 146,
+        "en": "ASK YOUR MOTHER",
+        "zh": "问问妈妈"
+    },
+    {
+        "id": 147,
+        "en": "PERHAPS, WHEN YOU’RE OLDER",
+        "zh": "也许在你年纪稍长时"
+    },
+    {
+        "id": 148,
+        "en": "MAYBE",
+        "zh": "也许"
+    },
+    {
+        "id": 149,
+        "en": "FINISH SOMETHING ELSE FIRST",
+        "zh": "先完成其他事情"
+    },
+    {
+        "id": 150,
+        "en": "YOU MAY HAVE OPPOSITION",
+        "zh": "你可能会遭遇反对"
+    },
+    {
+        "id": 151,
+        "en": "YOU ARE TOO CLOSE TO SEE",
+        "zh": "近在眼前"
+    },
+    {
+        "id": 152,
+        "en": "THE SITUATION IS UNCLEAR",
+        "zh": "情况不明"
+    },
+    {
+        "id": 153,
+        "en": "A SUBSTANTIAL EFFORT WILL BE REQUIRED",
+        "zh": "需要付出巨大努力"
+    },
+    {
+        "id": 154,
+        "en": "ALLOW YOURSELF TO REST FIRST",
+        "zh": "先让自己休息"
+    },
+    {
+        "id": 155,
+        "en": "THE CHANCE WILL NOT COME AGAIN SOON",
+        "zh": "机不可失时不再来"
+    },
+    {
+        "id": 156,
+        "en": "THE ANSWER MAY COME TO YOU IN ANOTHER LANGUAGE",
+        "zh": "答案可能以另一种语言呈现给你"
+    },
+    {
+        "id": 157,
+        "en": "RECONSIDER YOUR APPROACH",
+        "zh": "重新考虑你的做法"
+    },
+    {
+        "id": 158,
+        "en": "IT WOULD BE INADVISABLE",
+        "zh": "不宜"
+    },
+    {
+        "id": 159,
+        "en": "THERE IS A SMALL PRICE TO PAY",
+        "zh": "有一点小代价"
+    },
+    {
+        "id": 160,
+        "en": "WAIT FOR A BETTER OFFER",
+        "zh": "等待更好的条件"
+    },
+    {
+        "id": 161,
+        "en": "SETTLE IT SOON",
+        "zh": "尽快解决"
+    },
+    {
+        "id": 162,
+        "en": "REMAIN OBJECTIVE",
+        "zh": "保持客观"
+    },
+    {
+        "id": 163,
+        "en": "YES, BUT DON’T FORCE IT",
+        "zh": "是的但不要强迫"
+    },
+    {
+        "id": 164,
+        "en": "GET A CLEARER VIEW",
+        "zh": "看清楚"
+    },
+    {
+        "id": 165,
+        "en": "BE DELIGHTFULLY SURE OF IT",
+        "zh": "愉快地确定它"
+    },
+    {
+        "id": 166,
+        "en": "NOW YOU CAN",
+        "zh": "现在可以"
+    },
+    {
+        "id": 167,
+        "en": "PROVIDED YOU SAY “THANK YOU”",
+        "zh": "只要你说谢谢"
+    },
+    {
+        "id": 168,
+        "en": "DON’T OVERDO IT",
+        "zh": "适可而止"
+    },
+    {
+        "id": 169,
+        "en": "IT WILL SUSTAIN YOU",
+        "zh": "它将支持你"
+    },
+    {
+        "id": 170,
+        "en": "IT COULD COST YOU",
+        "zh": "这可能会让你付出代价"
+    },
+    {
+        "id": 171,
+        "en": "ADOPT AN ADVENTUROUS ATTITUDE",
+        "zh": "采取冒险的态度"
+    },
+    {
+        "id": 172,
+        "en": "IT IS SURE TO MAKE THINGS INTERESTING",
+        "zh": "一定会很有趣"
+    },
+    {
+        "id": 173,
+        "en": "BE PRACTICAL",
+        "zh": "脚踏实地"
+    },
+    {
+        "id": 174,
+        "en": "ARE YOU READY?",
+        "zh": "你准备好了吗"
+    },
+    {
+        "id": 175,
+        "en": "SAVE YOUR ENERGY",
+        "zh": "节省你的能量"
+    },
+    {
+        "id": 176,
+        "en": "PAY ATTENTION TO THE DETAILS",
+        "zh": "注意细节"
+    },
+    {
+        "id": 177,
+        "en": "IT IS CERTAIN",
+        "zh": "可以肯定的"
+    },
+    {
+        "id": 178,
+        "en": "IT IS UNCERTAIN",
+        "zh": "这是不确定的"
+    },
+    {
+        "id": 179,
+        "en": "THE OUTCOME WILL BE POSITIVE",
+        "zh": "结果将是积极的"
+    },
+    {
+        "id": 180,
+        "en": "YOU MAY HAVE TO DROP OTHER THINGS",
+        "zh": "你可能需要放弃其他事情"
+    },
+    {
+        "id": 181,
+        "en": "DON’T BE CONCERNED",
+        "zh": "不要担心"
+    },
+    {
+        "id": 182,
+        "en": "PREPARE FOR THE UNEXPECTED",
+        "zh": "未雨绸缪"
+    },
+    {
+        "id": 183,
+        "en": "TELL SOMEONE WHAT IT MEANS TO YOU",
+        "zh": "告诉别人这对你意味着什么"
+    },
+    {
+        "id": 184,
+        "en": "WHATEVER YOU DO, THE RESULTS WILL BE LASTING",
+        "zh": "无论你做什么效果都将是持久的"
+    },
+    {
+        "id": 185,
+        "en": "KEEP AN OPEN MIND",
+        "zh": "保持开放的心态"
+    },
+    {
+        "id": 186,
+        "en": "IT’S A GOOD TIME TO MAKE PLANS",
+        "zh": "制定计划的好时机"
+    },
+    {
+        "id": 187,
+        "en": "IT MAY BE AMBITIOUS, BUT YOU WILL FIND VALUE IN IT",
+        "zh": "这或许是一个有野心的计划但你会在其中找到价值"
+    },
+    {
+        "id": 188,
+        "en": "IT IS WORTH THE TROUBLE",
+        "zh": "不枉此行"
+    },
+    {
+        "id": 189,
+        "en": "YOU’LL OVERCOME ANY OBSTACLES",
+        "zh": "你会克服任何障碍"
+    },
+    {
+        "id": 190,
+        "en": "RELATED ISSUES MAY SURFACE",
+        "zh": "相关问题可能会浮出水面"
+    },
+    {
+        "id": 191,
+        "en": "YOU ARE SURE TO HAVE SUPPORT",
+        "zh": "一定会得到支持"
+    },
+    {
+        "id": 192,
+        "en": "ASSISTANCE WOULD MAKE YOUR PROGRESS A SUCCESS",
+        "zh": "协助将使你的进步取得成功"
+    },
+    {
+        "id": 193,
+        "en": "COLLABORATION WILL BE THE KEY",
+        "zh": "协作将是关键"
+    },
+    {
+        "id": 194,
+        "en": "SEEK OUT MORE OPTIONS",
+        "zh": "寻求更多选择"
+    },
+    {
+        "id": 195,
+        "en": "TAKE CHARGE",
+        "zh": "承担责任"
+    },
+    {
+        "id": 196,
+        "en": "IT CANNOT FAIL",
+        "zh": "它不会失败"
+    },
+    {
+        "id": 197,
+        "en": "YOU MUST ACT NOW",
+        "zh": "你必须立即行动"
+    },
+    {
+        "id": 198,
+        "en": "RESPECT THE RULES",
+        "zh": "尊重规则"
+    },
+    {
+        "id": 199,
+        "en": "GENTLE PERSISTENCE WILL PAY OFF",
+        "zh": "久久为功"
+    },
+    {
+        "id": 200,
+        "en": "YOU COULD BE DISAPPOINTED",
+        "zh": "你可能会失望"
+    },
+    {
+        "id": 201,
+        "en": "IT MAY ALREADY BE A DONE DEAL",
+        "zh": "可能已成定局"
+    },
+    {
+        "id": 202,
+        "en": "FOLLOW THROUGH WITH YOUR GOOD INTENTIONS",
+        "zh": "善始善终"
+    },
+    {
+        "id": 203,
+        "en": "TAKE MORE TIME TO DECIDE",
+        "zh": "需要更多时间决定"
+    },
+    {
+        "id": 204,
+        "en": "FOLLOW THROUGH ON YOUR OBLIGATIONS",
+        "zh": "履行义务"
+    },
+    {
+        "id": 205,
+        "en": "DON’T BE PRESSURED INTO ACTING TOO QUICKLY",
+        "zh": "不要急于求成"
+    },
+    {
+        "id": 206,
+        "en": "DON’T IGNORE THE OBVIOUS",
+        "zh": "不要忽视显而易见的事情"
+    },
+    {
+        "id": 207,
+        "en": "OTHERS WILL RESPECT YOUR CHOICES",
+        "zh": "其他人会尊重你的选择"
+    },
+    {
+        "id": 208,
+        "en": "DON’T BE TOO PRACTICAL",
+        "zh": "别太实际"
+    },
+    {
+        "id": 209,
+        "en": "BE A GOOD ROLE MODEL",
+        "zh": "以身作则"
+    },
+    {
+        "id": 210,
+        "en": "IT’S NOT WORTH A STRUGGLE",
+        "zh": "不值得努力"
+    },
+    {
+        "id": 211,
+        "en": "LISTEN CAREFULLY; THEN YOU WILL KNOW",
+        "zh": "仔细倾听你会知道"
+    },
+    {
+        "id": 212,
+        "en": "DON’T FORGET TO HAVE FUN",
+        "zh": "别忘了享受生活"
+    },
+    {
+        "id": 213,
+        "en": "DON’T DOUBT IT",
+        "zh": "不要怀疑"
+    },
+    {
+        "id": 214,
+        "en": "A STRONG COMMITMENT WILL ACHIEVE GOOD RESULTS",
+        "zh": "坚定的决心将会取得良好的成果"
+    },
+    {
+        "id": 215,
+        "en": "TRY A MORE UNLIKELY SOLUTION",
+        "zh": "试试更不可能的办法"
+    },
+    {
+        "id": 216,
+        "en": "LEAVE BEHIND OLD SOLUTIONS",
+        "zh": "弃旧图新"
+    },
+    {
+        "id": 217,
+        "en": "KEEP IT TO YOURSELF",
+        "zh": "留给自己"
+    },
+    {
+        "id": 218,
+        "en": "WATCH YOUR STEP AS YOU GO",
+        "zh": "慎行"
+    },
+    {
+        "id": 219,
+        "en": "EXPLORE IT WITH PLAYFUL CURIOSITY",
+        "zh": "铆足你的好奇心去探索"
+    },
+    {
+        "id": 220,
+        "en": "DON’T BE TOO DEMANDING",
+        "zh": "别太苛求"
+    },
+    {
+        "id": 221,
+        "en": "DON’T LEAVE ROOM FOR REGRET",
+        "zh": "不要留下遗憾的空间"
+    },
+    {
+        "id": 222,
+        "en": "ACT AS THOUGH IT IS ALREADY REAL",
+        "zh": "就好像它已经是真实的一样行事"
+    },
+    {
+        "id": 223,
+        "en": "IT ISN’T PERSONAL",
+        "zh": "这不是针对个人的"
+    },
+    {
+        "id": 224,
+        "en": "BE PERSISTENT",
+        "zh": "持之以恒"
+    },
+    {
+        "id": 225,
+        "en": "CHOOSE WHAT WILL MAKE YOU HAPPY",
+        "zh": "选择快乐"
+    },
+    {
+        "id": 226,
+        "en": "DON’T LET MONEY DECIDE IT",
+        "zh": "不要让金钱来决定"
+    },
+    {
+        "id": 227,
+        "en": "IT WILL WORK ITSELF OUT",
+        "zh": "会解决的"
+    },
+    {
+        "id": 228,
+        "en": "IF IT’S TOO DIFFICULT, MAYBE IT’S NOT YOURS",
+        "zh": "如果太难也许就不是你的了"
+    },
+    {
+        "id": 229,
+        "en": "IT COULD MEAN THAT YOU MAY HAVE TO DO SOMETHING THAT YOU’VE NEVER DONE",
+        "zh": "这可能意味着你可能需要做一些你从未尝试过的事情"
+    },
+    {
+        "id": 230,
+        "en": "DECIDE WHERE YOU WANT TO BE AND HEAD IN THAT DIRECTION",
+        "zh": "确定你想去的地方并朝着那个方向前进"
+    },
+    {
+        "id": 231,
+        "en": "CAST YOUR NET WIDER",
+        "zh": "扩大范围"
+    },
+    {
+        "id": 232,
+        "en": "MAKE NO ASSUMPTIONS",
+        "zh": "不要做任何假设"
+    },
+    {
+        "id": 233,
+        "en": "RESPECT THE FUNDAMENTALS",
+        "zh": "尊重基本原则"
+    },
+    {
+        "id": 234,
+        "en": "BE RESOURCEFUL",
+        "zh": "充分利用资源"
+    },
+    {
+        "id": 235,
+        "en": "FIND MORE TIME",
+        "zh": "寻找更多时间"
+    },
+    {
+        "id": 236,
+        "en": "NOTHING WILL COMPARE",
+        "zh": "无与伦比"
+    },
+    {
+        "id": 237,
+        "en": "IT WILL BE AN OPPORTUNITY",
+        "zh": "这将是一个机会"
+    },
+    {
+        "id": 238,
+        "en": "DON’T GIVE UP YOUR RIGHT TO WAIT",
+        "zh": "不要放弃等待的权利"
+    },
+    {
+        "id": 239,
+        "en": "BE DELIBERATE",
+        "zh": "深思熟虑"
+    },
+    {
+        "id": 240,
+        "en": "WHY IS IT IMPORTANT TO YOU?",
+        "zh": "为什么它对你很重要"
+    },
+    {
+        "id": 241,
+        "en": "DON’T LET THE MOMENT PASS",
+        "zh": "机不可失时不再来"
+    },
+    {
+        "id": 242,
+        "en": "YOU’LL GET WHAT YOU SETTLE FOR",
+        "zh": "你会得到你想要的"
+    },
+    {
+        "id": 243,
+        "en": "CHOOSE WHATEVER WILL HELP YOU TO GROW",
+        "zh": "选择任何能帮助你成长的"
+    },
+    {
+        "id": 244,
+        "en": "BE KIND",
+        "zh": "向善"
+    },
+    {
+        "id": 245,
+        "en": "REALIZE THAT TOO MANY CHOICES CAN BE AS DIFFICULT AS TOO FEW",
+        "zh": "认识到选择太多和选择太少一样困难"
+    },
+    {
+        "id": 246,
+        "en": "TAKE A CHANCE",
+        "zh": "抓住机会"
+    },
+    {
+        "id": 247,
+        "en": "YOU WILL HAVE EVERYTHING NECESSARY FOR YOUR SUCCESS",
+        "zh": "你将获得成功所需的一切"
+    },
+    {
+        "id": 248,
+        "en": "OTHERS MAY NOT APPROVE",
+        "zh": "他人未必赞同"
+    },
+    {
+        "id": 249,
+        "en": "YOU’LL HAVE THE STRENGTH YOU’LL NEED",
+        "zh": "你将拥有你需要的力量"
+    },
+    {
+        "id": 250,
+        "en": "INITIATE AN ADVENTURE",
+        "zh": "开始冒险"
+    },
+    {
+        "id": 251,
+        "en": "BE TACTFUL",
+        "zh": "机智一点"
+    },
+    {
+        "id": 252,
+        "en": "YOU’LL NEED TO CONSIDER OTHER WAYS",
+        "zh": "你需要考虑其他方法"
+    },
+    {
+        "id": 253,
+        "en": "FIGURE OUT A WAY",
+        "zh": "想办法"
+    },
+    {
+        "id": 254,
+        "en": "IT COULD BE A MATTER OF PRIDE",
+        "zh": "这可能是一个引以为豪的事情"
+    },
+    {
+        "id": 255,
+        "en": "PURSUE MORE VARIETY",
+        "zh": "追求多样化"
+    },
+    {
+        "id": 256,
+        "en": "DON’T GET CAUGHT UP IN YOUR EMOTIONS",
+        "zh": "不要陷入自己的情绪之中"
+    },
+    {
+        "id": 257,
+        "en": "PITCH IN WHATEVER YOU CAN",
+        "zh": "尽你所能"
+    },
+    {
+        "id": 258,
+        "en": "ARRIVE EARLY",
+        "zh": "提前到达"
+    },
+    {
+        "id": 259,
+        "en": "NO MATTER WHAT",
+        "zh": "无论如何"
+    },
+    {
+        "id": 260,
+        "en": "YOU ARE TOO CLOSE TO SEE",
+        "zh": "不识庐山真面目"
+    },
+    {
+        "id": 261,
+        "en": "YES",
+        "zh": "是的"
+    },
+    {
+        "id": 262,
+        "en": "DON’T TAKE A CHANCE",
+        "zh": "不要冒险"
+    },
+    {
+        "id": 263,
+        "en": "IT IS NOT SOMETHING TO BE TAKEN LIGHTLY",
+        "zh": "不可掉以轻心"
+    },
+    {
+        "id": 264,
+        "en": "BE CONTENT TO LEAVE WELL ENOUGH ALONE",
+        "zh": "善罢甘休"
+    },
+    {
+        "id": 265,
+        "en": "TOO MUCH ATTENTION IS ON THE DETAILS",
+        "zh": "过于注重细节"
+    },
+    {
+        "id": 266,
+        "en": "KEEP IT LIGHT",
+        "zh": "保持轻松"
+    },
+    {
+        "id": 267,
+        "en": "GET MORE SLEEP",
+        "zh": "多睡觉"
+    },
+    {
+        "id": 268,
+        "en": "RECONSIDER ANOTHER POSSIBILITY",
+        "zh": "另想办法"
+    },
+    {
+        "id": 269,
+        "en": "IT MAY NOT BE LOGICAL",
+        "zh": "未必合乎逻辑"
+    },
+    {
+        "id": 270,
+        "en": "THE ANSWER IS IN YOUR BACKYARD",
+        "zh": "答案就在你的身后"
+    },
+    {
+        "id": 271,
+        "en": "MAKE A CONTRIBUTION",
+        "zh": "做出贡献"
+    },
+    {
+        "id": 272,
+        "en": "USE YOUR IMAGINATION",
+        "zh": "发挥想象力"
+    },
+    {
+        "id": 273,
+        "en": "KNOW NO LIMITATIONS",
+        "zh": "无止境"
+    },
+    {
+        "id": 274,
+        "en": "BUILD SOMETHING BIGGER",
+        "zh": "更上一层楼"
+    },
+    {
+        "id": 275,
+        "en": "AIM HIGHER",
+        "zh": "志存高远"
+    },
+    {
+        "id": 276,
+        "en": "TAKE IT IN STRIDE",
+        "zh": "泰然处之"
+    },
+    {
+        "id": 277,
+        "en": "BE A GOOD SPORT",
+        "zh": "做个好运动员"
+    },
+    {
+        "id": 278,
+        "en": "TAKE THE LEAD",
+        "zh": "带头行动"
+    },
+    {
+        "id": 279,
+        "en": "THERE IS A SMALL PRICE TO PAY",
+        "zh": "有一点小代价"
+    },
+    {
+        "id": 280,
+        "en": "DON’T BE TOO CRITICAL",
+        "zh": "不要太苛刻"
+    },
+    {
+        "id": 281,
+        "en": "PUT YOUR FEELINGS IN THE RIGHT PLACE",
+        "zh": "正确对待感情"
+    },
+    {
+        "id": 282,
+        "en": "IDENTIFY WHAT MATTERS ABOUT IT",
+        "zh": "确定什么是重要的"
+    },
+    {
+        "id": 283,
+        "en": "HOW THINGS TURN OUT WILL DEPEND ON YOU",
+        "zh": "事在人为"
+    },
+    {
+        "id": 284,
+        "en": "LOOK FOR WHAT MAY BE HIDDEN",
+        "zh": "寻找可能隐藏的内容"
+    },
+    {
+        "id": 285,
+        "en": "LET YOUR EMOTIONS GUIDE YOU",
+        "zh": "让你的情绪引导你"
+    },
+    {
+        "id": 286,
+        "en": "REVEAL YOUR THOUGHTS TO A TRUSTED CONFIDANTE",
+        "zh": "向知己吐露心声"
+    },
+    {
+        "id": 287,
+        "en": "TAKE A CLOSER LOOK",
+        "zh": "仔细看"
+    },
+    {
+        "id": 288,
+        "en": "DON’T BE CONCERNED",
+        "zh": "别在意"
+    },
+    {
+        "id": 289,
+        "en": "YOU CAN DO THIS ON YOUR OWN",
+        "zh": "你可以自己做到"
+    },
+    {
+        "id": 290,
+        "en": "ASK FOR HELP",
+        "zh": "求援"
+    },
+    {
+        "id": 291,
+        "en": "CREATE MORE SPACE FOR IT",
+        "zh": "创造更多"
+    },
+    {
+        "id": 292,
+        "en": "DIVERT YOUR ATTENTION",
+        "zh": "转移视线"
+    },
+    {
+        "id": 293,
+        "en": "WHAT DO YOU WANT?",
+        "zh": "想想你想要什么"
+    },
+    {
+        "id": 294,
+        "en": "DO YOUR BEST TO SET THE STANDARD",
+        "zh": "尽量确立标准"
+    },
+    {
+        "id": 295,
+        "en": "THERE IS GOOD REASON TO BE OPTIMISTIC",
+        "zh": "我们有理由感到乐观"
+    },
+    {
+        "id": 296,
+        "en": "DON’T BE DISTRACTED",
+        "zh": "别分心"
+    },
+    {
+        "id": 297,
+        "en": "ENJOY A NEW SETTING",
+        "zh": "享受新环境"
+    },
+    {
+        "id": 298,
+        "en": "YOU WILL NEED TO ACCOMMODATE",
+        "zh": "你需要做出妥协"
+    },
+    {
+        "id": 299,
+        "en": "REMAIN OBJECTIVE",
+        "zh": "保持客观"
+    },
+    {
+        "id": 300,
+        "en": "TELL SOMEONE WHAT IT MEANS TO YOU",
+        "zh": "告诉别人这对你意味着什么"
+    },
+    {
+        "id": 301,
+        "en": "CONSIDER IT AN OPPORTUNITY",
+        "zh": "以此为契机"
+    },
+    {
+        "id": 302,
+        "en": "SEEK OUT THE PATH OF LEAST RESISTANCE",
+        "zh": "另辟蹊径"
+    },
+    {
+        "id": 303,
+        "en": "GOOD THINGS ARE SEEKING YOU OUT",
+        "zh": "好消息在等着你"
+    },
+    {
+        "id": 304,
+        "en": "IT WON’T MATTER WHEN YOU DO, BUT THAT YOU DO",
+        "zh": "什么时候做不重要而是你真正去做了"
+    },
+    {
+        "id": 305,
+        "en": "YOU MAY BE HANGING ON TO AN OUTDATED IDEAL",
+        "zh": "你可能还在固守一个过时的理念"
+    },
+    {
+        "id": 306,
+        "en": "IT’LL CHANGE YOUR LUCK",
+        "zh": "这会改变你的运气"
+    },
+    {
+        "id": 307,
+        "en": "DON’T RESIST",
+        "zh": "不要对抗"
+    },
+    {
+        "id": 308,
+        "en": "FOLLOW THE DIRECTIONS",
+        "zh": "遵循指示"
+    },
+    {
+        "id": 309,
+        "en": "THE BEST SOLUTION MAY BE THE OBVIOUS ONE",
+        "zh": "最好的解决方案可能就是最直接的"
+    },
+    {
+        "id": 310,
+        "en": "DON’T BE TOO CAUTIOUS",
+        "zh": "别太谨慎"
+    },
+    {
+        "id": 311,
+        "en": "YOU MAY REGRET IT",
+        "zh": "你可能会后悔"
+    },
+    {
+        "id": 312,
+        "en": "IS IT IMPORTANT TO YOU?",
+        "zh": "这对你来说重要吗"
+    },
+    {
+        "id": 313,
+        "en": "CHOOSE YOUR WORDS CAREFULLY",
+        "zh": "谨言慎行"
+    },
+    {
+        "id": 314,
+        "en": "LIMIT THE OPTIONS",
+        "zh": "选择有限"
+    },
+    {
+        "id": 315,
+        "en": "FOCUS YOUR ATTENTION",
+        "zh": "集中注意力"
+    },
+    {
+        "id": 316,
+        "en": "SHOULDN’T YOU BE OUTSIDE PLAYING?",
+        "zh": "你不应该在外面玩吗"
+    },
+    {
+        "id": 317,
+        "en": "WOULD IT BE A PLEASURE?",
+        "zh": "你乐意吗"
+    },
+    {
+        "id": 318,
+        "en": "BE ON TIME",
+        "zh": "准时"
+    },
+    {
+        "id": 319,
+        "en": "ASK YOUR FATHER",
+        "zh": "问问父亲"
+    },
+    {
+        "id": 320,
+        "en": "ASK YOUR MOTHER",
+        "zh": "问问妈妈"
+    },
+    {
+        "id": 321,
+        "en": "TAKE YOUR TIME",
+        "zh": "慢慢来"
+    },
+    {
+        "id": 322,
+        "en": "YES, BUT DON’T FORCE IT",
+        "zh": "是的但不要强迫"
+    },
+    {
+        "id": 323,
+        "en": "THERE IS MORE TO KNOW",
+        "zh": "还有更多需要了解"
+    },
+    {
+        "id": 324,
+        "en": "FIND OUT THE FACTS",
+        "zh": "弄清事实"
+    },
+    {
+        "id": 325,
+        "en": "NOT IF YOU’RE ALONE",
+        "zh": "一个人不行"
+    },
+    {
+        "id": 326,
+        "en": "UNCOVER MORE DETAILS",
+        "zh": "揭示更多细节"
+    },
+    {
+        "id": 327,
+        "en": "YOUR HEART ISN’T IN IT",
+        "zh": "你心不在焉"
+    },
+    {
+        "id": 328,
+        "en": "BE HAPPY FOR ANOTHER",
+        "zh": "替别人高兴"
+    },
+    {
+        "id": 329,
+        "en": "YOU ARE FAVORED",
+        "zh": "你备受青睐"
+    },
+    {
+        "id": 330,
+        "en": "NEVER",
+        "zh": "从来没有"
+    },
+    {
+        "id": 331,
+        "en": "A YEAR FROM NOW IT WON’T MATTER",
+        "zh": "一年后就无所谓了"
+    },
+    {
+        "id": 332,
+        "en": "ARE YOU READY?",
+        "zh": "你准备好了吗"
+    },
+    {
+        "id": 333,
+        "en": "YOU MUST",
+        "zh": "你必须"
+    },
+    {
+        "id": 334,
+        "en": "NO",
+        "zh": "不"
+    },
+    {
+        "id": 335,
+        "en": "CONSERVE YOUR RESOURCES",
+        "zh": "节约资源"
+    },
+    {
+        "id": 336,
+        "en": "BE A GOOD ROLE MODEL",
+        "zh": "以身作则"
+    },
+    {
+        "id": 337,
+        "en": "NEGOTIATE A BETTER DEAL",
+        "zh": "讨价还价"
+    },
+    {
+        "id": 338,
+        "en": "FAVOR THE GOOD THINGS",
+        "zh": "优先选择好的事物"
+    },
+    {
+        "id": 339,
+        "en": "DON’T LET IT BE RUINED BY REASON",
+        "zh": "不要让它被理性破坏"
+    },
+    {
+        "id": 340,
+        "en": "SLEEP ON IT",
+        "zh": "睡一觉再说"
+    },
+    {
+        "id": 341,
+        "en": "DO YOUR BEST",
+        "zh": "尽力而为"
+    },
+    {
+        "id": 342,
+        "en": "IT IS NOT SIGNIFICANT",
+        "zh": "无足轻重"
+    },
+    {
+        "id": 343,
+        "en": "YOU HAVE SO MUCH TO OFFER",
+        "zh": "你大有可为"
+    },
+    {
+        "id": 344,
+        "en": "KNOW WHAT’S IMPORTANT TO YOU",
+        "zh": "知道什么对你重要"
+    },
+    {
+        "id": 345,
+        "en": "YOU DESERVE THE BEST",
+        "zh": "你值得最好的"
+    },
+    {
+        "id": 346,
+        "en": "BETTER THINGS ARE SEEKING YOU OUT",
+        "zh": "更美好的事物在等着你"
+    },
+    {
+        "id": 347,
+        "en": "IT’S UP TO YOU",
+        "zh": "看你的了"
+    },
+    {
+        "id": 348,
+        "en": "CHOOSE WHAT MAKES YOU HAPPY",
+        "zh": "选择让你快乐的事"
+    },
+    {
+        "id": 349,
+        "en": "LET YOUR HEART LEAD THE WAY",
+        "zh": "让心引领方向"
+    },
+    {
+        "id": 350,
+        "en": "DON’T GET CAUGHT UP IN THE DETAILS",
+        "zh": "不要纠结于细节"
+    },
+    {
+        "id": 351,
+        "en": "ACKNOWLEDGMENTS",
+        "zh": "致谢"
+    }
+]

@@ -1,0 +1,39 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: laplacelab-prod
+resources:
+- ../../base
+- ./ingress.yaml
+
+secretGenerator:
+- name: laplacelab-fortune-backend
+  files:
+  - app.env
+
+# generatorOptions:
+#   disableNameSuffixHash: true
+
+images:
+- name: laplace-prod.tencentcloudcr.com/laplacelab-svc/laplacelab-fortune-backend
+  newName: registry.us-west-1.aliyuncs.com/laplacelab-svc/laplacelab-fortune-backend
+  newTag: 0.0.1
+
+patches:
+  - patch: |
+      - op: replace
+        path: /spec/template/spec/volumes
+        value: 
+        - name: config
+          secret:
+            secretName: laplacelab-fortune-backend
+      - op: replace
+        path: /spec/template/spec/containers/0/volumeMounts
+        value:
+        - mountPath: /app/config
+          name: config
+      - op: replace
+        path: /spec/template/spec/containers/0/imagePullPolicy
+        value: Always
+    target:
+      kind: Deployment
+      labelSelector: "app=laplacelab-fortune-backend"
